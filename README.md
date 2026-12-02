@@ -93,10 +93,10 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### B. KCL – Current measurements
 
-| KCL | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | V at A |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | -1.48A | 1.85A | 0.56A | 52.63V |
-| Practical | | | | | | |
+### | KCL | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | V at A |
+### |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+### | Theoritical | -1.48A | 1.85A | 0.56A | 52.63V |
+### | Practical | | | | | | |
 
 ## CALCULATIONS
 
